@@ -6,7 +6,7 @@ A serverless web app where signed-in users upload files to a private S3 bucket a
 
 **Write-up:** Coming soon on [Medium](https://techwriterb.medium.com).
 
-![App screenshot](../../projects/vault-web/src/assets/app.png)
+![App screenshot](src/assets/app.png)
 
 ## What it does
 
