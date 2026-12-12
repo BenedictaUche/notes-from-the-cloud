@@ -2,7 +2,7 @@
 
 A serverless web app where signed-in users upload files to a private S3 bucket and download them through short-lived links. Each user sees only their own files.
 
-**Live demo:** `[https://vault-web.amplify.app/](https://vault-web.amplify.app/)`
+**Live demo:** [https://vault-web.amplify.app/](https://vault-web.amplify.app/)
 
 **Write-up:** Coming soon on [Medium](https://techwriterb.medium.com).
 
