@@ -4,7 +4,7 @@ A serverless web app where signed-in users upload files to a private S3 bucket a
 
 **Live demo:** [https://vault-web.amplify.app/](https://vault-web.amplify.app/)
 
-**Write-up:** [Private S3 uploads with presigned URLs]([https://techwriterb.medium.com](https://github.com/BenedictaUche/notes-from-the-cloud/tree/master/projects/vault-web))
+**Write-up:** [Private S3 uploads with presigned URLs](https://github.com/BenedictaUche/notes-from-the-cloud/tree/master/projects/vault-web)
 
 ![App screenshot](src/assets/app.png)
 
